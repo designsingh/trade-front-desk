@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "name": "Trade Front Desk",
+    "workingNameNote": "Working name",
+    "tagline": "A website and an AI phone answerer for local trades, built for you and run for you.",
+    "baseUrl": "https://designsingh.github.io/trade-front-desk",
+    "contactEmail": "",
+    "year": "2026"
+  },
+  "industry": {
+    "trade": "HVAC",
+    "tradePeople": "heating and cooling contractors",
+    "tradePeopleShort": "HVAC contractors",
+    "cities": "Mississauga and Brampton",
+    "region": "Ontario",
+    "jobWord": "job",
+    "urgentExample": "a no-heat call at 11 pm",
+    "onTheJobExample": "in a basement swapping a furnace",
+    "services": ["Furnace repair", "AC repair", "Installations", "Maintenance plans"]
+  },
+  "offer": {
+    "currency": "CA$",
+    "taxNote": "Prices in Canadian dollars, plus applicable tax. Month to month, cancel any time.",
+    "founding": "The first 10 customers get setup free.",
+    "setupAfterFounding": "299",
+    "headlinePrice": "149",
+    "tiers": [
+      {"name": "Site", "price": "49", "points": ["A 5-page mobile website built for you", "Hosting and your own domain connected", "Tap-to-call buttons on every page", "Local business details search engines can read", "One content edit a month"]},
+      {"name": "Site + Answerer", "price": "149", "featured": true, "points": ["Everything in Site", "AI phone answerer for missed and after-hours calls, 150 minutes a month", "Missed-call text-back to the caller", "Review requests after a finished job", "Extra minutes CA$0.45 each"]},
+      {"name": "Growth", "price": "249", "points": ["Everything in Site + Answerer", "400 answerer minutes a month", "Online booking", "Quote follow-up texts"]}
+    ]
+  },
+  "faq": [
+    {"q": "Do I keep my phone number?", "a": "Yes. You forward the calls you can't take, or after-hours calls, to the answerer. Your number stays with your phone company, and turning forwarding off stops it."},
+    {"q": "Does the answerer pretend to be a person?", "a": "No. It tells callers it is a virtual assistant and that the call is recorded, and it offers to take a message for you instead."},
+    {"q": "What happens with an urgent call?", "a": "You choose what counts as urgent. The answerer takes the caller's name, address and problem and sends it to your phone right away, so you decide whether to call back now."},
+    {"q": "Who owns the website and the domain?", "a": "You do. If you leave, we hand over the domain and a copy of the site's content."},
+    {"q": "Is there a contract?", "a": "No. Plans are month to month and you can cancel any time."},
+    {"q": "What if I go over 150 minutes?", "a": "The answerer keeps working and extra minutes are CA$0.45 each. You can move to Growth if you're regularly over."},
+    {"q": "What does the free audit check?", "a": "The basics that help search engines and AI assistants understand and recommend a local business. The audit page lists exactly what it checks and what it can't check."}
+  ]
+}
