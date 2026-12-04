@@ -11,7 +11,7 @@
     {"icon": "heat", "name": "Furnace repair and installation", "copy": "No heat, strange noises or a furnace that keeps shutting off. We find the cause, explain the fix and give you the price first."},
     {"icon": "cool", "name": "Air conditioner repair and installation", "copy": "Warm air, a unit that won't start or a system near the end of its life. Repair it or replace it, your call."},
     {"icon": "tool", "name": "Heat pump installation and repair", "copy": "One system for heating and cooling. We help you decide whether it suits your home."},
-    {"icon": "water", "name": "24-hour emergency repairs", "copy": "Heating and cooling failures don't wait for business hours. Call any time."}
+    {"icon": "clock", "name": "24-hour emergency repairs", "copy": "Heating and cooling failures don't wait for business hours. Call any time."}
   ],
   "answer_copy": "Every call gets answered. If the team is on a job, a virtual assistant takes your name, address and what's wrong, and sends it to a technician right away.",
   "areas": ["Mississauga", "Oakville", "Burlington", "Milton"]
