@@ -55,7 +55,7 @@ def landing():
 </div>
 <section id="what"><div class="wrap">
 <h2>What you get</h2>
-<p class="sub">Two things that work together, set up and looked after for you.</p>
+<p class="sub">Three things that work together, set up and looked after for you.</p>
 <div class="grid">
 <div class="card"><h3>A website built for phones</h3><p>Your services, your service area and a tap-to-call button on every page, written so search engines and AI assistants can tell what you do and where.</p></div>
 <div class="card"><h3>An AI phone answerer</h3><p>When you can't pick up, it answers, says it's a virtual assistant, takes the caller's name, address and problem, and texts you the details.</p></div>
@@ -125,12 +125,12 @@ def sample(s):
     svc = "".join(f'<div class="card">{SAMPLE_ICONS.get(x.get("icon","tool"),"")}<h3>{e(x["name"])}</h3><p>{e(x["copy"])}</p></div>' for x in s["services"])
     areas = ", ".join(s["areas"])
     banner = f'<div class="banner" role="note"><div class="wrap">Sample concept made by {e(B["name"])} (working name). Not affiliated with or endorsed by {e(s["name"])}. Not their live website.</div></div>'
-    css = """<style>.s-hero{background:linear-gradient(160deg,#0b3d4a,#0b5d6b);color:#fff;padding:48px 0}.s-hero h1{color:#fff;font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}.s-hero p{color:#dcecef;font-size:19px;max-width:640px;margin:0 0 22px}.s-hero .btn.primary{background:#fff;color:#0b3d4a;border-color:#fff}.s-hero .btn.ghost{color:#fff;border-color:#fff}.callbar{position:sticky;bottom:0;background:#0b5d6b;padding:10px 0;text-align:center}.callbar a{color:#fff;font-weight:700;text-decoration:none;font-size:18px}.wm{position:fixed;right:-40px;top:90px;transform:rotate(35deg);background:#d9622b;color:#fff;font-weight:700;font-size:12px;padding:4px 50px;letter-spacing:.05em;z-index:5;pointer-events:none}@media(max-width:520px){.wm{top:70px;right:-52px}}</style>"""
+    css = """<style>.s-hero{background:linear-gradient(160deg,#0b3d4a,#0b5d6b);color:#fff;padding:48px 0}.s-hero h1{color:#fff;font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}.s-hero p{color:#dcecef;font-size:19px;max-width:640px;margin:0 0 22px}.s-hero .btn.primary{background:#fff;color:#0b3d4a;border-color:#fff}.s-hero .btn.ghost{color:#fff;border-color:#fff}.callbar{position:sticky;bottom:0;background:#0b5d6b;padding:10px 0;text-align:center}.callbar a{color:#fff;font-weight:700;text-decoration:none;font-size:18px}.wm{position:fixed;right:-44px;top:auto;bottom:90px;transform:rotate(35deg);background:#d9622b;color:#fff;font-weight:700;font-size:12px;padding:4px 50px;letter-spacing:.05em;z-index:5;pointer-events:none}@media(max-width:520px){.wm{bottom:80px;right:-54px}}</style>"""
     body = f"""{banner}<div class="wm" aria-hidden="true">SAMPLE CONCEPT</div>
 <header class="site"><div class="wrap"><span class="logo">{e(s['name'])}</span><nav class="top" aria-label="Sample"><a href="#services">Services</a><a href="#area">Service area</a><a href="tel:{e(tel)}">{e(s['phone_display'])}</a></nav></div></header>
 <main>
 <div class="s-hero"><div class="wrap">
-<h1>{e(s['headline'])}</h1><p>{e(s['subhead'])}</p>
+<p style="margin:0 0 10px"><span class="badge">Sample concept</span></p><h1>{e(s['headline'])}</h1><p>{e(s['subhead'])}</p>
 <div class="btns"><a class="btn primary" href="tel:{e(tel)}">Call {e(s['phone_display'])}</a><a class="btn ghost" href="#services">See services</a></div>
 </div></div>
 <section id="services"><div class="wrap"><h2>Services</h2><p class="sub">{e(s['services_intro'])}</p><div class="grid">{svc}</div></div></section>
